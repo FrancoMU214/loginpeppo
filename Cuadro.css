@@ -1,0 +1,169 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Roboto", sans-serif;
+}
+
+body {
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: linear-gradient(135deg, #8bc6f8 0%, #a09efb 50%, #d4b4f5 100%);
+}
+
+.tarjeta {
+    position: relative;
+    background-color: white;
+    border-radius: 40px;
+    box-shadow: 6px 6px 15px 0px #00000040;
+    padding: 3rem;
+    width: 100%;
+    max-width: 420px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.encabezado {
+    text-align: center;
+    margin-bottom: 2rem;
+}
+
+.logo {
+    font-weight: 700;
+    font-size: 1.8rem;
+    color: #333;
+    margin-bottom: 1rem;
+}
+
+.encabezado h2 {
+    font-size: 1.4rem;
+    color: #222;
+    margin-bottom: 0.5rem;
+}
+
+.encabezado p {
+    color: #666;
+    font-size: 0.95rem;
+}
+
+.campo {
+    width: 100%;
+    margin-bottom: 1.25rem;
+}
+
+.campo label {
+    display: block;
+    margin-bottom: 0.5rem;
+    font-weight: 600;
+    color: #444;
+    font-size: 0.9rem;
+}
+
+.campo input {
+    width: 100%;
+    padding: 0.85rem 1rem;
+    border: 1px solid #ddd;
+    border-radius: 10px;
+    font-size: 1rem;
+}
+
+.contenedor-contrasena {
+    position: relative;
+    display: flex;
+    align-items: center;
+}
+
+.contenedor-contrasena input {
+    padding-right: 3rem;
+}
+
+.contenedor-contrasena .material-icons-outlined {
+    position: absolute;
+    right: 1rem;
+    color: #999;
+    cursor: pointer;
+}
+
+.opciones {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 1.5rem;
+    font-size: 0.9rem;
+    width: 100%;
+}
+
+.recordar {
+    display: flex;
+    align-items: center;
+    color: #555;
+}
+
+.recordar input {
+    margin-right: 0.5rem;
+}
+
+a.olvido {
+    color: #6a5af9;
+    text-decoration: none;
+    font-weight: 600;
+}
+
+a.olvido:hover {
+    text-decoration: underline;
+}
+
+.boton {
+    width: 100%;
+    padding: 0.9rem;
+    border: none;
+    border-radius: 10px;
+    font-size: 1rem;
+    font-weight: 600;
+    cursor: pointer;
+    margin-bottom: 1rem;
+    transition: background-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+.boton-principal {
+    background-color: #6a5af9;
+    color: white;
+}
+
+.boton-principal:hover {
+    background-color: #5a4ae9;
+    box-shadow: 0 4px 15px rgba(106, 90, 249, 0.3);
+}
+
+.boton-google {
+    background-color: #f8f9fa;
+    color: #333;
+    border: 1px solid #ddd;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.75rem;
+}
+
+.boton-google:hover {
+    background-color: #f1f3f5;
+}
+
+.registro {
+    text-align: center;
+    font-size: 0.9rem;
+    color: #555;
+}
+
+.registro a {
+    color: #6a5af9;
+    font-weight: 600;
+    text-decoration: none;
+}
+
+.registro a:hover {
+    text-decoration: underline;
+}
